@@ -1,3 +1,4 @@
-name: unslop
-description: |
-  Unslop skill for UK/UX improvement.
+interface:
+  display_name: "Unslop"
+  short_description: "Turn vibecoded, AI-looking UI into a designed interface"
+  default_prompt: "Use $unslop on this screen so it stops looking AI-generated."
