@@ -1,0 +1,19 @@
+{
+  "name": "apex-gp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "APEX GP - F1 style racing game (canvas 2D, offline PWA, online rooms)",
+  "scripts": {
+    "start": "node server.mjs",
+    "db:migrate": "node --env-file=.env scripts/db-migrate.mjs"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "8.23.1",
+    "socket.io": "^4.7.5"
+  },
+  "devDependencies": {
+    "@types/pg": "8.20.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "APEX GP",
+  "short_name": "APEX GP",
+  "description": "Jogo de corrida estilo Formula 1. Offline, com salas online.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b0c10",
+  "theme_color": "#0b0c10",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
